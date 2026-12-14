@@ -1,0 +1,21 @@
+# Credenciais: nunca vão para o git
+.env
+*.json.key
+*credentials*.json
+*service-account*.json
+chave*.json
+
+# Arquivos que o coletor grava em testes locais
+dados/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Editor e sistema
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
